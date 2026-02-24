@@ -57,7 +57,7 @@ h3 {
     border-bottom-left-radius: 20px;
     border-bottom-right-radius: 20px;
     position: relative;
-
+    user-select: none;
 }
 
 .key {
@@ -70,6 +70,8 @@ h3 {
     display: flex;
     justify-content: center;
     align-items: end;
+    transition: all 0.1s ease;
+    cursor: pointer;
 
 }
 
@@ -85,6 +87,27 @@ h3 {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: all 0.1s ease;
+    cursor: pointer;
+}
+
+/* For click */
+.key:active {
+    background-color: rgb(180, 180, 180);
+}
+
+.keySharp:active {
+    background-color: rgb(40, 40, 40);
+}
+
+
+/* For key press */
+.key.active {
+    background-color: rgb(180, 180, 180);
+}
+
+.keySharp.active {
+    background-color: rgb(40, 40, 40);
 }
 
 #keyG-S {
@@ -102,9 +125,6 @@ h3 {
 #keyD-S {
     left: 66.5%;
 }
-
-
-
 
 
 /*  Responsive Design  */
